@@ -6,10 +6,10 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/Autumn-27/norma/llm"
-	"github.com/Autumn-27/norma/noa"
-	"github.com/Autumn-27/norma/permission"
-	"github.com/Autumn-27/norma/tool"
+	"github.com/JuniorSilvaL/Norma/llm"
+	"github.com/JuniorSilvaL/Norma/noa"
+	"github.com/JuniorSilvaL/Norma/permission"
+	"github.com/JuniorSilvaL/Norma/tool"
 )
 
 // newCompressTool builds the one tool noa exposes.
